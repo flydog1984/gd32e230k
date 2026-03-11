@@ -1,0 +1,1 @@
+rm ./output/main.o ./output/main.d

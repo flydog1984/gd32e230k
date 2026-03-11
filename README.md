@@ -1,0 +1,3 @@
+# GD32E230K
+
+用gd32e230K芯片外扩UART/DO/DI/ADC等资源。
